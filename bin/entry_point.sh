@@ -30,6 +30,7 @@ ensure_bundle_deps() {
     bundle install --jobs 4 --retry 3
 }
 
+# Modified livereload
 start_jekyll() {
     manage_gemfile_lock
     ensure_bundle_deps
