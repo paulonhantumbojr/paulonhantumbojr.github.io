@@ -42,7 +42,15 @@ latest_posts:
     font-size: 0.85rem;
     color: var(--global-theme-color);
   }
+
+  @media (max-width: 767px) {
+    .research-tags {
+      clear: both;
+      position: relative;
+    }
+  } 
 </style>
+
 
 <div style="text-align: justify" markdown="1">
 
