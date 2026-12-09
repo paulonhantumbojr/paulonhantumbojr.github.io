@@ -58,6 +58,6 @@ I recently completed my master's thesis at [LMSD](https://www.mech.kuleuven.be/e
 
 Earlier, I researched **humanoid robot persuasion** for encouraging prosocial behaviour at the [Monash Robotics Lab](https://www.monash.edu/engineering/robotics/about/facilities), supervised by Dr. [Nicole Robinson](https://research.qut.edu.au/qcr/people/nicole-robinson/) and Dr. [Leimin Tian](https://tianleimin.github.io/). In parallel, I worked on **visual servoing** for VR-based robot teleoperation at the [Human Robot Interaction lab](https://www.uts.edu.au/research/centres/robotics-institute/our-research/research-labs/human-robot-interaction-lab) at UTS, supervised by Prof. [Marc Carmichael](https://profiles.uts.edu.au/Marc.Carmichael).
 
-Currently, my research interests lie in how robots interact with **compliant media**, towards **real-time, dexterous** manipulation and locomotion. I am also interested in novel **biomimetic robot design** that enhances human-robot interaction in unstructured environments.
+Currently, my research interests lie in how robots interact with **compliant media**, towards **real-time, dexterous** manipulation and locomotion. I am also interested in novel **biomimetic designs** that lead to **service robots** that are more adaptable in unstructured environments.
 
 </div>
