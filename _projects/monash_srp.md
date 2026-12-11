@@ -53,7 +53,7 @@ This project centered on programming and deploying a humanoid Pepper robot in co
 - Designing behavioral flow scripts for the robot, integrating multimodal outputs (verbal, gestural, and facial responses) to simulate social influence strategies using JavaScript and Python.
 - Developing a set of experiments to test influence tactics (e.g.,  prompting agreement or persuasion) and monitoring human behavioral changes in response to robot prompts.
 - Building user-friendly front-end interfaces for questionnaire and response collection, designed for participants to interact with pre- and post-robot sessions.
-- Executing lab-based trials, acting as the facilitator and observer to ensure data consistency and integrity across participants.
+- Executing lab trials, acting as the facilitator and observer to ensure data consistency and integrity across participants.
 - Conducting mixed-methods data analysis, including both quantitative assessment (e.g., agreement rate changes) and qualitative coding of participant feedback to identify patterns of robot-human engagement.
 
 The project focused on experimental design, user interaction testing, and behavioral programming in human-robot interaction studies, with an understanding of how robotic behaviors can influence human perception and decision-making in subtle, persuasive ways.
