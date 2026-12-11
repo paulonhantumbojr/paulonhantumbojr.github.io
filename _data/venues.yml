@@ -2,6 +2,14 @@
   url: https://aapt.scitation.org/journal/ajp
   color: "#00369f"
 
+"Sci. Robot.":
+  url: https://www.science.org/journal/scirobotics
+  color: "#1a7f5a"
+
+"IEEE RA-L":
+  url: https://www.ieee-ras.org/publications/ra-l
+  color: "#1a5fa8"
+  
 "PhysRev":
   url: https://journals.aps.org/
 

@@ -198,16 +198,15 @@ newsletter:
 # -----------------------------------------------------------------------------
 
 # Uncomment respective collection to prevent display in search
-collections: {}
-# collections:
+collections:
   # books:
   #   output: true
   # news:
   #   defaults:
   #     layout: post
   #   output: true
-  # projects:
-    # output: true
+  projects:
+    output: true
   # teachings:
   #   output: true 
 

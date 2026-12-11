@@ -3,10 +3,9 @@ layout: page
 title: Projects
 permalink: /projects/
 description:
-published: false
-nav: false # true
+nav: true 
 nav_order: 3
-display_categories: [work, fun]
+# display_categories: [work, fun]
 horizontal: false
 ---
 
