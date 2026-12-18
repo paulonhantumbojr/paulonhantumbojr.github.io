@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Autonomous Multi-Room Exploration with a Quadruped
+title: Autonomous Multi-Room Exploration with a Solo12 Quadruped
 description:
 img: assets/img/projects/Solo_arcs/task.png
 importance: 4
@@ -33,7 +33,8 @@ published: true
 
 <p class="project-people">
   <strong>Supervisor(s):</strong>
-  <a href="https://www.kuleuven.be/wieiswie/nl/person/00154092" target="_blank" rel="noopener">Dr. Alexander Badri-Spröwitz</a>
+  <a href="https://www.kuleuven.be/wieiswie/nl/person/00154092" target="_blank" rel="noopener">Dr. Alexander Badri-Spröwitz</a>,
+  <a href="https://www.kuleuven.be/wieiswie/nl/person/00144904" target="_blank" rel="noopener">Dr. Renaud Detry</a>
   <br>
   <em>Department of Mechanical Engineering, KU Leuven</em>
 </p>
@@ -44,7 +45,7 @@ published: true
 
 <div style="text-align: justify" markdown="1">
 
-This project involved the end-to-end development of a **state-machine architecture** for the Solo12 quadruped robot {% cite grimminger2020open %}. The objective was to **autonomously explore a multi-room arena**, locate and retrieve a designated object, and execute predefined manipulation tasks, including door interaction and emergency button toggling. The work integrated **locomotion, localization and mapping, and manipulation** into a cohesive pipeline.
+This project involved the end-to-end development of a **finite-state-machine architecture** for the Solo12 quadruped robot {% cite grimminger2020open %}. The objective was to **autonomously explore a multi-room arena**, locate and retrieve a designated object, and execute predefined manipulation tasks, including door interaction and emergency button toggling. The work integrated **locomotion, localization and mapping, and manipulation** into a cohesive pipeline.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
