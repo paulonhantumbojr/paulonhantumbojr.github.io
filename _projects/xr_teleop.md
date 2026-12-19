@@ -55,7 +55,7 @@ published: true
 
 <div style="text-align: justify" markdown="1">
 
-Conducted under the UTS Robotics Fieldwork program in collaboration with the UTS Robotics Institute, this project explored novel approaches to **teleoperation through immersive human-robot interaction**. The work aimed to enhance robotic manipulation in complex or inaccessible environments by **embedding virtual reality (VR)** into the control loop of robotic systems, particularly in mobile pick-and-place scenarios.
+Conducted under the UTS Robotics Fieldwork program in collaboration with the UTS Robotics Institute, this project explored novel approaches to **teleoperation through immersive human-robot interaction**. The work aimed to enhance manipulation in complex or inaccessible environments by embedding a **digital twin** into the control loop of a cobot in a mobile pick-and-place scenario.
 
 The project involved the design and development of an **eye-in-hand VR teleoperation system** for the Sawyer 7-DOF robotic manipulator, enabling intuitive remote pick-and-place control. Traditional teleoperation interfaces often rely on joystick or third-person control schemes, limiting spatial awareness and responsiveness. This project aimed to replace that paradigm by delivering a first-person, embodied user experience through immersive mixed reality. 
 
