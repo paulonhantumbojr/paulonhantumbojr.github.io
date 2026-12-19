@@ -3,6 +3,8 @@ layout: page
 title: "Magnetoflux: Stray-Field Magnetic Sensing for Muscle-Driven Bionic Prosthetic"
 description:
 img: assets/img/projects/Magnetoflux/MFC.png
+# video: assets/video/projects/solo12_arcs/solo12_output.mp4
+poster: assets/img/projects/Magnetoflux/MFC.png
 importance: 2
 category: work
 published: true

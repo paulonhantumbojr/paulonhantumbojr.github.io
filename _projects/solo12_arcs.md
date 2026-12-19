@@ -3,6 +3,8 @@ layout: page
 title: Autonomous Multi-Room Exploration with a Solo12 Quadruped
 description:
 img: assets/img/projects/Solo_arcs/task.png
+video: assets/video/projects/solo12_arcs/solo12_output.mp4
+poster: assets/img/projects/Solo_arcs/task.png
 importance: 4
 category: work
 related_publications: true

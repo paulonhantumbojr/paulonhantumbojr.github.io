@@ -3,6 +3,8 @@ layout: page
 title: Non-Contact Full-Field Displacement Measurement for Flexible Component Manipulation
 description: 
 img: assets/img/projects/MSc_thesis/tire_thesis.png
+video: assets/video/projects/stress_cam/tire_tracks.mp4
+poster: assets/img/projects/MSc_thesis/tire_thesis.png
 importance: 1
 published: true
 category: work

@@ -1,0 +1,63 @@
+{%- comment -%}
+  Project card thumbnail. Shows the `img` image from the project's front matter.
+  If the project also sets `video:` (.mp4/.webm/.ogg/.mov), that video is layered
+  over the image and plays only while the card is hovered; the image returns on
+  mouse-out. The video is not downloaded until the first hover (preload="none").
+  Params: project, class, sizes (passed through to figure.liquid).
+{%- endcomment -%}
+<div class="project-media">
+  {% include figure.liquid loading="eager" path=include.project.img sizes=include.sizes alt="project thumbnail" class=include.class %}
+  {% if include.project.video %}
+    <video
+      class="project-hover-video"
+      src="{{ include.project.video | relative_url }}"
+      muted
+      loop
+      playsinline
+      preload="none"
+      aria-hidden="true"
+    ></video>
+  {% endif %}
+</div>
+
+{% unless project_media_assets_loaded %}
+  {% assign project_media_assets_loaded = true %}
+  <style>
+    .project-media {
+      position: relative;
+      overflow: hidden;
+    }
+    .project-media .project-hover-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      pointer-events: none;
+    }
+    .project-media .project-hover-video.is-playing {
+      opacity: 1;
+    }
+  </style>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll(".project-media .project-hover-video").forEach(function (video) {
+        var card = video.closest(".card") || video.parentElement;
+        video.addEventListener("playing", function () {
+          video.classList.add("is-playing");
+        });
+        card.addEventListener("mouseenter", function () {
+          var p = video.play();
+          if (p) p.catch(function () {});
+        });
+        card.addEventListener("mouseleave", function () {
+          video.pause();
+          video.currentTime = 0;
+          video.classList.remove("is-playing");
+        });
+      });
+    });
+  </script>
+{% endunless %}

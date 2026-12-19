@@ -3,6 +3,8 @@ layout: page
 title: Conformity, Compliance and Persuasion of Humanoid Robots in Social Settings
 description:
 img: assets/img/projects/Monash_srp/pepper_hi.jpg
+video: assets/video/projects/monash_srp/quiz_pepper.mp4
+poster: assets/img/projects/Monash_srp/pepper_hi.jpg
 importance: 5
 category: work
 published: true

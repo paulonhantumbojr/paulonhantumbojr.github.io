@@ -3,6 +3,8 @@ layout: page
 title: "OpenXR: Eye-in-Hand Telerobotics"
 description: 
 img: assets/img/projects/XR_teleop/scene_1.jpg
+video: assets/video/projects/xr_teleop/xr_control.mp4
+poster: assets/img/projects/XR_teleop/scene_1.jpg
 importance: 6
 category: work
 published: true

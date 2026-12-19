@@ -3,6 +3,8 @@ layout: page
 title: Dinosaur-Inspired Multi-toed Robot Feet for Agile Bipedal Locomotion
 description: 
 img: assets/img/projects/Birdbot/bird_3f.png
+video: assets/video/projects/birdbot/birdbot_run.mp4
+poster: assets/img/projects/Birdbot/bird_3f.png
 importance: 3
 category: work
 related_publications: true
