@@ -34,7 +34,7 @@ category: work
 
 <p class="project-people">
   <strong>Supervisor(s):</strong>
-  <a href="https://www.kuleuven.be/wieiswie/nl/person/00055809" target="_blank" rel="noopener">Dr. Frank Naets</a>,
+  <a href="https://www.kuleuven.be/wieiswie/nl/person/00055809" target="_blank" rel="noopener">Prof. dr. ir. Frank Naets</a>,
   <a href="https://www.kuleuven.be/wieiswie/nl/person/00088880" target="_blank" rel="noopener">Dr. ir. Matteo Kirchner</a>,
   <a href="https://www.kuleuven.be/wieiswie/nl/person/00139473" target="_blank" rel="noopener">Dr. Thijs Willems</a>,
   <a href="https://www.kuleuven.be/wieiswie/nl/person/00173425" target="_blank" rel="noopener">Ir. Wim Trekels</a>
