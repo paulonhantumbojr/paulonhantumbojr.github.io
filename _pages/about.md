@@ -1,6 +1,6 @@
 ---
 layout: about
-title: About
+title: "👤 About"
 permalink: /
 subtitle: Robotics and Mechatronics | (2025) <a href="https://eng.kuleuven.be/en/study/masters/mech/mastermechanicalengineering">KU Leuven</a> MSc MechE, (2023) <a href="https://www.uts.edu.au/courses/bachelor-of-engineering-science">UTS</a> BEngSc Mechatronics
 
